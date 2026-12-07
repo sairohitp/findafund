@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/findafund",
+  "branch": "main",
+  "title": "FindAFund",
+  "description": "Discover, search and filter Indian government grants across departments, with an AI assistant for questions.",
+  "accent": "#087f5b",
+  "app": "https://sairohitp.github.io/findafund/"
+}
