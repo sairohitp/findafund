@@ -7,7 +7,9 @@ export interface AIRecommendation {
   reason: string;
 }
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+// Created on first use, so the app still renders when no API key is configured.
+let client: GoogleGenAI | undefined;
+const ai = { get models() { return (client ??= new GoogleGenAI({ apiKey: process.env.API_KEY })).models; } };
 
 const responseSchema = {
   type: Type.ARRAY,
